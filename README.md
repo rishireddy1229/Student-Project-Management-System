@@ -295,7 +295,3 @@ This project was developed as part of academic coursework to demonstrate:
 * Role-Based Workflow Management
 
 ---
-
-# 👨‍💻 Author
-
-Suhail Afroz
